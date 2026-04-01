@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AgroLink</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LANDING -->
+<div id="landing" class="section active">
+  <h1>🌱 AgroLink</h1>
+  <button onclick="show('farmer')">Farmer</button>
+  <button onclick="show('buyer')">Buyer</button>
+</div>
+
+<!-- FARMER -->
+<div id="farmer" class="section">
+  <h2>Farmer Form</h2>
+
+  <input id="name" placeholder="Name">
+  <input id="crop" placeholder="Crop">
+  <input id="price" placeholder="Price">
+  <input id="location" placeholder="Location">
+  <input id="phone" placeholder="Phone">
+
+  <input type="file" id="image">
+
+  <img id="preview" />
+
+  <button onclick="previewImage()">Preview</button>
+  <button onclick="submitFarmer()">Submit</button>
+</div>
+
+<!-- BUYER -->
+<div id="buyer" class="section">
+  <h2>Listings</h2>
+
+  <input id="filterCrop" placeholder="Filter Crop">
+  <input id="filterLoc" placeholder="Filter Location">
+  <button onclick="loadFarmers()">Filter</button>
+
+  <div id="list"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
